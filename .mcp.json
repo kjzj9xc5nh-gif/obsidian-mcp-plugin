@@ -5,7 +5,6 @@
       "args": ["${CLAUDE_PLUGIN_DATA}/node_modules/obsidian-mcp-server/dist/index.js"],
       "env": {
         "OBSIDIAN_API_KEY": "${user_config.obsidian_api_key}",
-        "OBSIDIAN_BASE_URL": "http://127.0.0.1:${user_config.obsidian_port}",
         "OBSIDIAN_VERIFY_SSL": "false",
         "OBSIDIAN_ENABLE_CACHE": "true",
         "NODE_PATH": "${CLAUDE_PLUGIN_DATA}/node_modules"

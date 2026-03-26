@@ -32,7 +32,8 @@ claude --plugin-dir /path/to/obsidian-mcp-plugin
 
 On first run, you'll be prompted for:
 - **obsidian_api_key** — your API key from the Local REST API plugin settings
-- **obsidian_port** — the REST API port (default: 27123)
+
+The server connects to `http://127.0.0.1:27123` by default (the Local REST API default port).
 
 ## Plugin structure
 

@@ -2,6 +2,6 @@
   "name": "obsidian-mcp-plugin-deps",
   "private": true,
   "dependencies": {
-    "obsidian-mcp-server": "^1.0.0"
+    "obsidian-mcp-server": "^2.0.0"
   }
 }
