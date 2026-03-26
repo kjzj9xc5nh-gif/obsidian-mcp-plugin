@@ -1,0 +1,22 @@
+{
+  "name": "obsidian-vault",
+  "version": "1.0.0",
+  "description": "Connect Claude to your Obsidian vault via the Local REST API. Read, write, search notes, manage frontmatter and tags.",
+  "author": {
+    "name": "Chris Holloway",
+    "url": "https://github.com/hollowaze"
+  },
+  "repository": "https://github.com/hollowaze/obsidian-mcp-plugin",
+  "license": "MIT",
+  "keywords": ["obsidian", "notes", "vault", "knowledge-management", "markdown", "frontmatter"],
+  "userConfig": {
+    "obsidian_api_key": {
+      "description": "API key from Obsidian Local REST API plugin (Settings > Community plugins > Local REST API)",
+      "sensitive": true
+    },
+    "obsidian_port": {
+      "description": "Obsidian REST API port (default: 27123)",
+      "sensitive": false
+    }
+  }
+}
